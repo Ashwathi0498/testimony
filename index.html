@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Testimonial with Properly Aligned Text</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #02265d;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+  }
+  .testimonial-wrapper {
+    position: relative;
+    background: #ffffff;
+    width: 350px;
+    height: 350px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .inside-open-quote {
+    position: absolute;
+    top: -30px;
+    left: 20px;
+    font-size: 100px; /* increased from 70px */
+    color: #ff7043;
+    font-weight: 700;
+    pointer-events: none;
+    user-select: none;
+  }
+  .inside-close-quote {
+    position: absolute;
+    bottom: -70px; /* moved downward */
+    right: 20px;
+    font-size: 100px; /* enlarged */
+    color: #ff7043;
+    font-weight: 700;
+    pointer-events: none;
+    user-select: none;
+    line-height: 0.7;
+  }
+  .profile-bubble {
+    position: absolute;
+    top: -30px;
+    right: 20px;
+    background: #ff7043;
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(255,112,67,0.6);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 2;
+  }
+  .profile-bubble::before {
+    content: "“";
+    color: #ff7043;
+    font-size: 20px;
+    margin-right: 8px;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .profile-photo {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .testimonial-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 60px;
+    max-width: 280px;
+  }
+  .star-rating {
+    color: #ffb300;
+    font-size: 22px;
+    margin-top: 25px;
+  }
+  
+  .contact-info {
+    margin-top: 60px; /* add margin to avoid overlap */
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .symbol {
+    background-color: orange;
+    color: black;
+    font-weight: bold;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+  <div class="testimonial-wrapper">
+    <div class="inside-open-quote">“</div>
+    <div class="inside-close-quote">”</div>
+
+    <div class="profile-bubble">
+      <div class="profile-photo">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLTF1ypsnp4lSY_Xg73J9kr9PP23dwpSZpVniPaMRa9XYE3ZtjIhd5rA95OHcoGRS2I8VF1zz7s71ez81kZVjbWndiFaz-LxqRkT5HxSFgVccqVG4SGhTf4mqVRE5Bb4erPgdORJ5uUZ3oIyMh4BVd90UBlNK8n6dk2EjLKj6zdDUO-T0CjyFV742ADMbM/s664/IMG_20160705_213316_485.JPG" alt="Akshay Kumar" />
+      </div>
+      Akshay Kumar
+    </div>
+
+    <div class="testimonial-text">
+      Innovation thrives where ideas connect and collaboration grows. Stay focused on purpose, but flexible in approach. True progress comes not from speed alone, but from steady, thoughtful effort that transforms challenges into opportunities.
+    </div>
+    <div class="star-rating">★★★★★</div>
+  </div>
+
+  <div class="contact-info">
+    <div class="contact-item">
+      <span class="symbol">✉</span>
+      <span class="contact-text">example@email.com</span>
+    </div>
+    <div class="contact-item">
+      <span class="symbol">📞</span>
+      <span class="contact-text">+91 98765 43210</span>
+    </div>
+  </div>
+</body>
+</html>
